@@ -1,0 +1,19 @@
+:root { --accent: #0b6fa4; --muted: #555; }
+* { box-sizing: border-box; }
+body { font-family: system-ui, Arial, sans-serif; margin:0; color:#222; line-height:1.5; }
+.container { max-width:1000px; margin:0 auto; padding:20px; }
+.site-header { background:#fff; border-bottom:1px solid #eee; position:sticky; top:0; }
+.site-header .container { display:flex; justify-content:space-between; align-items:center; }
+.brand { font-weight:700; }
+.nav a { margin-left:16px; text-decoration:none; color:var(--muted); }
+.hero { background: linear-gradient(180deg,#f6fbff,#fff); padding:40px 0; text-align:left; }
+.hero h1 { margin:0 0 8px; font-size:28px; }
+.btn { background:var(--accent); color:#fff; padding:10px 14px; border-radius:6px; text-decoration:none; display:inline-block; }
+.section { padding:32px 0; }
+.site-footer { background:#f8f9fb; padding:12px 0; text-align:center; color:#666; }
+@media (max-width:600px){ .nav { display:none; } }
+
+.cards { gap:18px; }
+.card h3 { margin-top:0; color:#0b5f86; }
+.testimonials blockquote { margin:12px 0; font-style:italic; color:#333; }
+.testimonials cite { display:block; margin-top:8px; font-style:normal; color:var(--muted); font-size:0.9rem; }
