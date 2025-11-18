@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Clinic — Coming Soon</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">My Clinic</div>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h1>Welcome to My Clinic</h1>
+        <p>Simple, friendly care. Book an appointment soon.</p>
+        <a class="btn" href="#contact">Book Appointment</a>
+      </div>
+    </section>
+
+        <section id="about" class="container section">
+      <h2>About</h2>
+      <p>Short intro about the clinic goes here.</p>
+    </section>
+
+    <section id="services" class="container section">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <article class="card">
+      <h3>Orthopedic Physiotherapy</h3>
+      <p>Treatment for back pain, joint pain, post-surgical rehab and mobility restoration. Initial assessment + personalized plan.</p>
+    </article>
+
+    <article class="card">
+      <h3>Sports Rehabilitation</h3>
+      <p>Injury rehab, return-to-play protocols, strength & conditioning, and performance-focused therapy.</p>
+    </article>
+
+    <article class="card">
+      <h3>Neurological Rehabilitation</h3>
+      <p>Stroke recovery, balance & gait training, and neuro-retraining with measurable goals.</p>
+    </article>
+
+    <article class="card">
+      <h3>Pain Management</h3>
+      <p>Manual therapy, electrotherapy, and exercise programs to reduce chronic pain and improve function.</p>
+    </article>
+  </div>
+</section>
+ 
+<section id="testimonials" class="container section">
+  <h2>What our patients say</h2>
+  <div class="testimonials">
+    <blockquote>
+      "After months of back pain I regained mobility — the team at My Clinic were outstanding."
+      <cite>— Priya K., Chennai</cite>
+    </blockquote>
+
+    <blockquote>
+      "Professional care and a clear rehab plan. Highly recommend."
+      <cite>— Ravi S., Chennai</cite>
+    </blockquote>
+
+    <!-- Add more testimonials as needed -->
+  </div>
+</section>
+
+
+
+
+    <section id="contact" class="container section">
+      <h2>Contact</h2>
+      <p>Phone: +91 12345 67890</p>
+      <p>Email: info@example.com</p>
+    </section>
+  </main>
+
+  <form name="contact" method="POST" data-netlify="true" action="/thank-you.html" netlify-honeypot="bot-field" class="form">
+  <input type="hidden" name="form-name" value="contact">
+  <!-- honeypot and fields -->
+</form>
+
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> My Clinic</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
